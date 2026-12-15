@@ -24,6 +24,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   orientation: 'portrait',
   scheme: current.scheme,
   userInterfaceStyle: 'automatic',
+  icon: './assets/images/icon.png',
   ios: {
     supportsTablet: true,
     bundleIdentifier: current.id,
@@ -33,6 +34,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     package: current.id,
     versionCode: 1,
     adaptiveIcon: {
+      foregroundImage: './assets/images/adaptive-icon.png',
       backgroundColor: '#FF7A00',
     },
     permissions: ['VIBRATE'],
