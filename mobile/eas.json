@@ -21,7 +21,7 @@
       },
       "env": {
         "APP_VARIANT": "preview",
-        "EXPO_PUBLIC_API_URL": "https://simulations-elliott-membership-yacht.trycloudflare.com"
+        "EXPO_PUBLIC_API_URL": "https://mashle-ebon.vercel.app"
       }
     },
     "production": {
@@ -32,7 +32,7 @@
       },
       "env": {
         "APP_VARIANT": "production",
-        "EXPO_PUBLIC_API_URL": "https://simulations-elliott-membership-yacht.trycloudflare.com"
+        "EXPO_PUBLIC_API_URL": "https://mashle-ebon.vercel.app"
       }
     }
   },
