@@ -6,7 +6,7 @@ type Variant = 'development' | 'preview' | 'production';
 const variant = (process.env.APP_VARIANT ?? 'development') as Variant;
 
 // Isi dengan project ID (format UUID) yang muncul setelah menjalankan `eas init`
-const EAS_PROJECT_ID = '';
+const EAS_PROJECT_ID = 'd3e21d47-3cba-4d6a-9ae8-096ce0ddff92';
 
 const VARIANTS: Record<Variant, { name: string; id: string; scheme: string }> = {
   development: { name: 'MASHLE (Dev)', id: 'com.mashle.workout.dev', scheme: 'mashle-dev' },
