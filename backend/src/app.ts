@@ -1,6 +1,6 @@
 import cors from 'cors';
 import express, { type Express } from 'express';
-import helmet from 'helmet';
+import helmetImport from 'helmet';
 import type { DbClient } from './db/pool.js';
 import { AppError, errorHandler } from './middleware/errorHandler.js';
 import { createAuthRouter } from './routes/auth.js';
@@ -8,6 +8,11 @@ import { createLearningRouter } from './routes/learning.js';
 import { createLibraryRouter } from './routes/library.js';
 import { createProfileRouter } from './routes/profile.js';
 import { createWorkoutsRouter } from './routes/workouts.js';
+
+// Kompatibel dengan resolusi modul ESM (lokal) maupun CommonJS (build Vercel)
+type HelmetFn = (typeof import('helmet'))['default'];
+const helmet = ((helmetImport as unknown as { default?: HelmetFn }).default ??
+  helmetImport) as unknown as HelmetFn;
 
 export interface AppDependencies {
   db: DbClient;
